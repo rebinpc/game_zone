@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>گیم‌زون | دنیای بازی‌ها</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="گیم زون">
+        <span class="brand-mark">G</span>
+        <span>گیم<span class="brand-accent">زون</span></span>
+      </a>
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a class="active" href="#home">خانه</a>
+        <a href="#popular">داغ‌ترین‌ها</a>
+        <a href="#all-games">همه بازی‌ها</a>
+      </nav>
+      <a class="header-cta" href="#all-games">کشف بازی‌ها <span>←</span></a>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="pulse"></span> دنیای بازی، فقط یک کلیک فاصله دارد</span>
+          <h1>وقتشه وارد<br><span>دنیای بازی‌ها</span> بشی!</h1>
+          <p>از بازی‌های هیجان‌انگیز و ماجراجویی تا رقابت‌های نفس‌گیر؛ بازی بعدی‌ات را اینجا پیدا کن.</p>
+          <a class="primary-button" href="#popular">بزن بریم <span>←</span></a>
+        </div>
+        <div class="hero-art" aria-label="تصویر گرافیکی دسته بازی">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-glow"></div>
+          <div class="gamepad">
+            <span class="cross">✣</span><span class="btn-dot dot-a"></span><span class="btn-dot dot-b"></span>
+            <span class="stick stick-one"></span><span class="stick stick-two"></span>
+          </div>
+          <span class="floating-tag tag-top">LEVEL UP ✦</span>
+          <span class="floating-tag tag-bottom">PLAY YOUR WAY</span>
+        </div>
+        <div class="hero-index">01 <span>/</span> 03</div>
+      </section>
+
+      <section class="section-block" id="popular">
+        <div class="section-heading">
+          <div><span class="section-kicker">پیشنهاد ویژه</span><h2>داغ‌ترین بازی‌ها <span class="heading-spark">✦</span></h2></div>
+          <a class="text-link" href="#all-games">مشاهده همه <span>←</span></a>
+        </div>
+        <div class="featured-grid" id="featured-games"></div>
+      </section>
+
+      <section class="section-block all-section" id="all-games">
+        <div class="section-heading all-heading">
+          <div><span class="section-kicker">کتابخانه گیم‌زون</span><h2>همه بازی‌ها</h2></div>
+          <span class="game-count" id="game-count">۰ بازی</span>
+        </div>
+        <div class="toolbar">
+          <label class="search-box">
+            <span class="search-icon">⌕</span>
+            <input id="search-input" type="search" placeholder="اسم بازی رو جستجو کن..." autocomplete="off">
+            <kbd>⌘ K</kbd>
+          </label>
+          <div class="filters" id="filters">
+            <button class="filter-chip selected" data-filter="همه">همه</button>
+            <button class="filter-chip" data-filter="ماجراجویی">ماجراجویی</button>
+            <button class="filter-chip" data-filter="ورزشی">ورزشی</button>
+            <button class="filter-chip" data-filter="مسابقه‌ای">مسابقه‌ای</button>
+            <button class="filter-chip" data-filter="اکشن">اکشن</button>
+          </div>
+        </div>
+        <div class="game-list" id="game-list"></div>
+        <div class="empty-state" id="empty-state" hidden>
+          <span>⌕</span><h3>بازی‌ای پیدا نشد!</h3><p>عبارت دیگری جستجو کن یا فیلترها را تغییر بده.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark">G</span><span>گیم<span class="brand-accent">زون</span></span></a>
+      <p>یه دنیای بزرگ برای عاشقان بازی 🎮</p>
+      <span class="copyright">© ۲۰۲۶ GameZone</span>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
